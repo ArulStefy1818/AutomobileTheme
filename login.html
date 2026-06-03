@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup</title>
+
+<link rel="stylesheet" href="login.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="left-side">
+
+        <div class="overlay"></div>
+
+        <div class="left-content">
+
+            <a href="index.html" class="logo-link">
+                <img src="Stackly-logo-Blue.webp" alt="Logo">
+            </a>
+
+            <h2>Welcome To Stackly</h2>
+
+            <p>
+                Professional automobile repair services with certified technicians and modern equipment.
+            </p>
+
+            <div class="home-btn">
+                <a href="index.html" class="go-home">
+                    <i class="fa-solid fa-house"></i> Go Home
+                </a>
+            </div>
+
+    </div>
+    </div>
+
+    
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right-side">
+
+        <div class="toggle-buttons">
+
+            <button id="loginBtn" class="active">
+                Login
+            </button>
+
+            <button id="signupBtn">
+                Sign Up
+            </button>
+
+        </div>
+
+        <!-- LOGIN FORM -->
+
+        <div class="form-container active" id="loginForm">
+
+            <h2>Login Account</h2>
+
+            <form>
+
+                <div class="input-box">
+
+                    <label>Role</label>
+
+                    <select>
+                        <option>Select Role</option>
+                        <option>Admin</option>
+                        <option>Customer</option>
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email" placeholder="Enter Email">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <div class="password-box">
+
+                        <input type="password" id="loginPassword"
+                        placeholder="Enter Password">
+
+                        <i class="fa-solid fa-eye"
+                        onclick="togglePassword('loginPassword',this)">
+                        </i>
+
+                    </div>
+
+                </div>
+
+                <div class="options">
+
+                    <label>
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
+
+                    <a href="404.html">Forgot Password?</a>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <p class="switch-text">
+
+                Don't have an account?
+
+                <a href="#" id="showSignup">
+                    Sign Up
+                </a>
+
+            </p>
+
+        </div>
+
+        <!-- SIGNUP FORM -->
+
+        <div class="form-container" id="signupForm">
+
+            <h2>Create Account</h2>
+
+            <form>
+
+                <div class="input-box">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                    placeholder="Enter Full Name">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Role</label>
+
+                    <select>
+                        <option>Select Role</option>
+                        <option>Admin</option>
+                        <option>Customer</option>
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Email</label>
+
+                    <input type="email"
+                    placeholder="Enter Email">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Password</label>
+
+                    <div class="password-box">
+
+                        <input type="password"
+                        id="signupPassword"
+                        placeholder="Create Password">
+
+                        <i class="fa-solid fa-eye"
+                        onclick="togglePassword('signupPassword',this)">
+                        </i>
+
+                    </div>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Confirm Password</label>
+
+                    <div class="password-box">
+
+                        <input type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password">
+
+                        <i class="fa-solid fa-eye"
+                        onclick="togglePassword('confirmPassword',this)">
+                        </i>
+
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="switch-text">
+
+                Already have an account?
+
+                <a href="#" id="showLogin">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+
+ 
+</body>
+</html>

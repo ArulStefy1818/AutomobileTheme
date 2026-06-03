@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h2>🚗 Stackly Workshop Admin</h2>
+
+        <div class="header-right">
+            <div class="user-email" id="userEmail">admin@stackly.com</div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+    <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="Stackly Logo">
+    </a>
+
+    <h3>STACKLY GARAGE</h3>
+
+    <!-- TOP MENU -->
+    <div class="sidebar-menu">
+        <a href="admin.html"><i class="fa-solid fa-gauge"></i> Dashboard</a>
+        <a href="vehicles.html"><i class="fa-solid fa-car"></i> Vehicles</a>
+        <a href="customers.html"><i class="fa-solid fa-users"></i> Customers</a>
+        <a href="booking.html"><i class="fa-solid fa-calendar-check"></i> Bookings</a>
+        <a href="invoice.html"><i class="fa-solid fa-file-invoice"></i> Invoices</a>
+        <a href="setting.html"><i class="fa-solid fa-gear"></i> Settings</a>
+    </div>
+
+    <!-- BOTTOM ICONS -->
+    <div class="sidebar-bottom">
+        <a href="index.html" class="logout-link">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </a>
+    </div>
+
+</div>
+
+        <div class="booking-wrapper">
+
+    <div class="booking-title">
+        <h2>📅 Booking Management</h2>
+        <p>All workshop appointments in a structured view</p>
+    </div>
+
+    <div class="table-container">
+
+        <table class="booking-table">
+
+            <thead>
+                <tr>
+                    <th>Vehicle</th>
+                    <th>Number</th>
+                    <th>Customer</th>
+                    <th>Service</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Hyundai i20</td>
+                    <td>TN 10 AB 1234</td>
+                    <td>Ravi Kumar</td>
+                    <td>Engine Repair</td>
+                    <td>10:30 AM</td>
+                    <td><span class="status confirmed">Confirmed</span></td>
+                </tr>
+
+                <tr>
+                    <td>Toyota Innova</td>
+                    <td>TN 09 XY 5678</td>
+                    <td>Priya Sharma</td>
+                    <td>Full Service</td>
+                    <td>1:00 PM</td>
+                    <td><span class="status pending">Pending</span></td>
+                </tr>
+
+                <tr>
+                    <td>Maruti Swift</td>
+                    <td>TN 11 CD 9012</td>
+                    <td>Arjun Mehta</td>
+                    <td>Oil Change</td>
+                    <td>Yesterday</td>
+                    <td><span class="status completed">Completed</span></td>
+                </tr>
+
+                <tr>
+                    <td>Honda City</td>
+                    <td>TN 07 GH 3456</td>
+                    <td>Suresh</td>
+                    <td>Brake Repair</td>
+                    <td>3:00 PM</td>
+                    <td><span class="status cancelled">Cancelled</span></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+        <script src="admin.js"></script>
+
+</body>
+
+</html>

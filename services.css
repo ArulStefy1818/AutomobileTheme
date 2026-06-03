@@ -1,0 +1,98 @@
+/* SERVICES BANNER */
+
+.page-banner{
+    position: relative;
+    width: 100%;
+    height: 450px;
+    background: url("service-bg.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.banner-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+}
+
+.banner-content{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #fff;
+    animation: bannerFade 1.2s ease;
+}
+
+.banner-content h1{
+    font-size: 70px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.breadcrumb{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.breadcrumb a{
+    color: #fff;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.breadcrumb a:hover{
+    color:#ff4d1c;
+}
+
+@keyframes bannerFade{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+    .page-banner{
+        height: 350px;
+    }
+
+    .banner-content h1{
+        font-size: 45px;
+    }
+
+    .breadcrumb{
+        font-size: 16px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+    .page-banner{
+        height: 280px;
+    }
+
+    .banner-content h1{
+        font-size: 32px;
+    }
+
+    .breadcrumb{
+        font-size: 14px;
+        flex-wrap: wrap;
+    }
+}

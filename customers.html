@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h2>🚗 Stackly Workshop Admin</h2>
+
+        <div class="header-right">
+            <div class="user-email" id="userEmail">admin@stackly.com</div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+    <a href="admin.html">
+        <img src="Stackly-logo-Blue.webp" alt="Stackly Logo">
+    </a>
+
+    <h3>STACKLY GARAGE</h3>
+
+    <!-- TOP MENU -->
+    <div class="sidebar-menu">
+        <a href="admin.html"><i class="fa-solid fa-gauge"></i> Dashboard</a>
+        <a href="vehicles.html"><i class="fa-solid fa-car"></i> Vehicles</a>
+        <a href="customers.html"><i class="fa-solid fa-users"></i> Customers</a>
+        <a href="booking.html"><i class="fa-solid fa-calendar-check"></i> Bookings</a>
+        <a href="invoice.html"><i class="fa-solid fa-file-invoice"></i> Invoices</a>
+        <a href="setting.html"><i class="fa-solid fa-gear"></i> Settings</a>
+    </div>
+
+    <!-- BOTTOM ICONS -->
+    <div class="sidebar-bottom">
+        <a href="index.html" class="logout-link">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </a>
+    </div>
+
+</div>
+
+        <!-- CONTENT -->
+        <div class="content">
+
+            <!-- HEADER CARD -->
+            <div class="card highlight">
+                <h2>👤 Customer Database</h2>
+                <p>Manage all vehicle owners, service history, and contact details in one place.</p>
+            </div>
+
+            <!-- STATS -->
+             
+            <!-- CUSTOMER LIST -->
+            <div class="customer-grid">
+
+    <div class="customer-card vip">
+        <img src="testimaonial1.webp" alt="User">
+
+        <h4>Ravi Kumar</h4>
+        <p>📞 9876543210</p>
+        <p>🚗 Hyundai i20</p>
+
+        <span class="tag vip-tag">VIP</span>
+    </div>
+
+    <div class="customer-card">
+        <img src="girl.webp" alt="User">
+
+        <h4>Priya Sharma</h4>
+        <p>📞 9123456780</p>
+        <p>🚗 Toyota Innova</p>
+
+        <span class="tag regular-tag">Regular</span>
+    </div>
+
+    <div class="customer-card new">
+        <img src="testmaonail2.webp" alt="User">
+
+        <h4>Arjun Mehta</h4>
+        <p>📞 9988776655</p>
+        <p>🚗 Maruti Swift</p>
+
+        <span class="tag new-tag">New</span>
+    </div>
+
+</div>
+            <!-- SERVICE INSIGHT -->
+            <div class="content">
+
+            <!-- HEADER CARD -->
+            <div class="card highlight">
+                <h2>📊 Customer Behavior Analytics</h2>
+                <p>Real-time insights about customer activity, satisfaction, and service trends.</p>
+            </div>
+
+            <!-- INSIGHT CARDS -->
+            <div class="insight-grid">
+
+                <div class="insight-card">
+                    <div class="icon">⭐</div>
+                    <h3>Average Rating</h3>
+                    <p>4.7 / 5</p>
+                    <span>Customer satisfaction is excellent</span>
+                </div>
+
+                <div class="insight-card">
+                    <div class="icon">🔧</div>
+                    <h3>Top Service</h3>
+                    <p>Engine Repair</p>
+                    <span>Most requested service type</span>
+                </div>
+
+                <div class="insight-card">
+                    <div class="icon">🚗</div>
+                    <h3>Return Rate</h3>
+                    <p>65%</p>
+                    <span>Customers return within 6 months</span>
+                </div>
+
+            </div>
+
+            <!-- ANALYTICS SUMMARY -->
+            <div class="card">
+                <h3>📈 Insights Summary</h3>
+
+                <p>✔ Customers trust engine-related services the most.</p>
+                <p>✔ Service satisfaction is increasing month by month.</p>
+                <p>✔ Repeat customers generate higher revenue.</p>
+                <p>✔ Fast service delivery improves ratings significantly.</p>
+            </div>
+
+        </div>
+    </div>
+
+             
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

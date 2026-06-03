@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AutoFix Garage</title>
+
+<link rel="stylesheet" href="index.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= LOADING SCREEN ================= -->
+<div class="loader">
+
+    <img src="Stackly-logo-Blue.webp" alt="Stackly Logo" class="loader-logo">
+
+    <div class="car-container">
+
+        <div class="road"></div>
+
+        <img src="car.webp" alt="Car" class="car">
+
+    </div>
+
+    <h2>Loading Stackly Garage...</h2>
+
+</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<!-- VIDEO BACKGROUND -->
+
+<div class="video-container">
+
+<video class="bg-video active" autoplay muted playsinline>
+
+<source src="video3.mp4" type="video/mp4">
+
+</video>
+
+<video class="bg-video" muted playsinline>
+
+<source src="video2.mp4" type="video/mp4">
+
+</video>
+
+<video class="bg-video" muted playsinline>
+
+<source src="video1.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<div class="menu-overlay" id="overlay"></div>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+    <a href="index.html">
+        <img src="Stackly-logo-Blue.webp" alt="stackly">
+    </a>
+
+</div>
+
+<nav class="desktop-nav">
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="blog.html">Blog</a>
+
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<div class="right-section">
+
+<a href="login.html"><button class="login-btn">
+
+Login
+
+</button></a>
+
+<div class="hamburger" id="hamburger">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- MOBILE MENU -->
+
+<div class="mobile-menu" id="mobileMenu">
+
+<div class="close-btn" id="closeMenu">
+
+<i class="fa-solid fa-xmark"></i>
+
+</div>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="blog.html">Blog</a>
+
+<a href="contact.html">Contact</a>
+
+<a href="login.html"><button class="mobile-login">
+
+Login
+
+</button></a>
+
+</div>
+
+
+<!-- HERO CONTENT -->
+
+<div class="hero-content">
+
+<h1>
+
+CAR REPAIR & AUTO <br>
+
+SERVICES
+
+</h1>
+
+<p>
+
+Professional automobile repair services with skilled mechanics and modern equipment.
+
+</p>
+
+<div class="buttons">
+
+<a href="404.html"><button class="primary">
+
+Appointment
+
+</button></a>
+
+<a href="404.html"><button class="secondary">
+
+Learn More
+
+</button></a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="services">
+
+<div class="service-container">
+
+<!-- CARD 1 -->
+
+<div class="service-card reveal">
+
+<div class="service-top">
+
+<span class="number">01</span>
+
+<div class="line"></div>
+
+</div>
+
+<div class="card-box">
+
+<div class="icon">
+
+<i class="fa-solid fa-gauge-high"></i>
+
+</div>
+
+<h2>PERFORMANCE CHECK</h2>
+
+<p>
+
+Professional engine diagnostics and performance tuning for maximum efficiency.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+
+<div class="service-card reveal">
+
+<div class="service-top">
+
+<span class="number">02</span>
+
+<div class="line"></div>
+
+</div>
+
+<div class="card-box">
+
+<div class="icon">
+
+<i class="fa-solid fa-screwdriver-wrench"></i>
+
+</div>
+
+<h2>AUTO REPAIR SERVICES</h2>
+
+<p>
+
+Complete repair services from engine maintenance to brake inspections.
+
+</p>
+
+</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+
+<div class="service-card reveal">
+
+<div class="service-top">
+
+<span class="number">03</span>
+
+<div class="line"></div>
+
+</div>
+
+<div class="card-box">
+
+<div class="icon">
+
+<i class="fa-solid fa-truck"></i>
+
+</div>
+
+<h2>FLEET SERVICES</h2>
+
+<p>
+
+Fleet maintenance services for commercial and business vehicles.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="why-choose">
+
+<div class="why-container">
+
+<!-- LEFT SIDE -->
+
+<div class="why-left scroll-show">
+
+<span class="bg-text">
+
+CHOOSE
+
+</span>
+
+<h2>
+
+WHY CHOOSE US
+
+</h2>
+
+<p>
+
+Our experienced technicians provide premium automobile repair services using modern equipment and advanced diagnostics to keep your vehicle running perfectly.
+
+</p>
+
+
+<div class="why-points">
+
+<h3>
+
+CERTIFIED TECHNICIANS
+
+</h3>
+
+<h3>
+
+COMPREHENSIVE REPAIR SERVICES
+
+</h3>
+
+<h3>
+
+1000+ FIVE STAR REVIEWS
+
+</h3>
+
+<h3>
+
+WARRANTY ON ALL KINDS OF REPAIRS
+
+</h3>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT SIDE -->
+
+<div class="why-right scroll-show">
+
+<img src="mechanic.webp" class="why-image" alt="mechanic">
+
+
+<div class="circle-badge">
+
+AUTO REPAIR
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="services-page reveal">
+    <div class="services-container-page">
+
+        <div class="services-left">
+            <span class="bg-text">SERVICES</span>
+
+            <h2>
+                DEDICATED <br>
+                SERVICES
+            </h2>
+
+            <p>
+    We provide comprehensive automotive repair and maintenance solutions
+    for all makes and models. From routine servicing and tire care to
+    advanced engine diagnostics and performance upgrades, our certified
+    technicians deliver reliable workmanship using the latest tools and
+    industry-leading practices.
+</p>
+
+            <a href="services.html" class="service-btn">
+                VIEW ALL SERVICES
+            </a>
+        </div>
+
+        <div class="services-right">
+
+    <div class="service-card-page reveal">
+        <div class="service-image">
+        <img src="service1.webp" alt="Tire Service">
+    </div>
+        <div class="content">
+            <h3>TIRE SERVICES AND MAINTENANCE</h3>
+
+            <p>
+                Professional tire inspection, rotation, balancing, puncture
+                repairs, and replacement services to ensure maximum safety,
+                performance, and fuel efficiency on every journey.
+            </p>
+
+            <a href="404.html">VIEW MORE</a>
+        </div>
+    </div>
+
+    <div class="service-card-page reveal">
+        <div class="service-image">
+        <img src="service2.webp" alt="Tire Service">
+    </div>
+
+        <div class="content">
+            <h3>ENGINE DIAGNOSTICS AND REPAIR</h3>
+
+            <p>
+                Advanced computerized diagnostics to detect engine issues,
+                improve performance, reduce emissions, and keep your vehicle
+                running smoothly.
+            </p>
+
+            <a href="404.html">VIEW MORE</a>
+        </div>
+    </div>
+
+    <div class="service-card-page reveal">
+        <div class="service-image">
+        <img src="service3.webp" alt="Tire Service">
+    </div>
+        <div class="content">
+            <h3>OIL CHANGE & PREVENTIVE MAINTENANCE</h3>
+
+            <p>
+                Regular oil changes, fluid checks, filter replacements, and
+                scheduled maintenance services designed to extend engine life
+                and prevent costly repairs.
+            </p>
+
+            <a href="404.html">VIEW MORE</a>
+        </div>
+    </div>
+    
+        </div>
+
+    </div>
+</section>
+
+<section class="testimonial">
+
+    <div class="testimonial-heading reveal">
+        <h2>SEE WHAT OUR SATISFIED <br> CUSTOMER SAYS</h2>
+        <span>TESTIMONIALS</span>
+    </div>
+
+    <div class="testimonial-container  reveal">
+
+        <button class="arrow prev" onclick="changeSlide(-1)">❮</button>
+
+        <div class="testimonial-content">
+
+            <div class="slide active">
+                <span class="quote">❝</span>
+                <h2>Dolores Olliva</h2>
+                <p class="location">From USA</p>
+                <p class="text">
+                    There are many variations of passages of Lorem Ipsum available,
+                    but the majority have suffered alteration in some form.
+                </p>
+                <img src="testimaonial1.webp" alt="Client">
+            </div>
+
+            <div class="slide">
+                <span class="quote">❝</span>
+                <h2>John Anderson</h2>
+                <p class="location">From Canada</p>
+                <p class="text">
+                    Excellent service and outstanding support. The team delivered
+                    exactly what we needed and exceeded our expectations.
+                </p>
+                <img src="testmaonail2.webp" alt="Client">
+            </div>
+
+            <div class="slide">
+                <span class="quote">❝</span>
+                <h2>Emma Watson</h2>
+                <p class="location">From UK</p>
+                <p class="text">
+                    Professional, creative and reliable. We are extremely satisfied
+                    with the quality of work and communication.
+                </p>
+                <img src="testimaonial3.webp" alt="Client">
+            </div>
+
+        </div>
+
+        <button class="arrow next" onclick="changeSlide(1)">❯</button>
+
+    </div>
+
+</section>
+<section class="client-section reveal">
+
+    <div class="stats">
+        <div class="stat-box">
+            <h2>18000+</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>10+</h2>
+            <p>Years Of Services</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>18500+</h2>
+            <p>Projects Completed</p>
+        </div>
+    </div>
+
+    <h2 class="clients-title">Trusted Clients</h2>
+
+    <div class="logo-slider">
+    <div class="client-logos">
+
+        <img src="logo1.webp" alt="Client 1">
+        <img src="logo2.webp" alt="Client 2">
+        <img src="logo3.webp" alt="Client 3">
+        <img src="logo4.webp" alt="Client 4">
+        <img src="logo5.webp" alt="Client 5">
+        <img src="logo6.webp" alt="Client 6">
+
+        <!-- Duplicate logos for seamless scrolling -->
+        <img src="logo1.webp" alt="Client 1">
+        <img src="logo2.webp" alt="Client 2">
+        <img src="logo3.webp" alt="Client 3">
+        <img src="logo4.webp" alt="Client 4">
+        <img src="logo5.webp" alt="Client 5">
+        <img src="logo6.webp" alt="Client 6">
+
+    </div>
+</div>
+
+</section>
+
+<section class="team-section">
+
+    <div class="team-heading">
+        <h2>Meet Our Expert Team</h2>
+        <p>
+            Our certified automotive professionals are dedicated to keeping your vehicle
+            running smoothly and safely.
+        </p>
+    </div>
+
+    <div class="team-container">
+
+        <!-- Team Member 1 -->
+        <div class="team-card">
+            <img src="team2.webp" alt="Senior Mechanic">
+
+            <div class="team-content">
+                <h3>Michael Johnson</h3>
+                <span>Senior Mechanic</span>
+
+                <p>
+                    10+ years of experience in engine diagnostics,
+                    repairs, and vehicle maintenance services.
+                </p>
+            </div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="team-card">
+            <img src="team1.webp" alt="Auto Technician">
+
+            <div class="team-content">
+                <h3>David Wilson</h3>
+                <span>Auto Technician</span>
+
+                <p>
+                    Specialized in brake systems, suspension repairs,
+                    and advanced automotive troubleshooting.
+                </p>
+            </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="team-card">
+            <img src="team3.webp" alt="Service Advisor">
+
+            <div class="team-content">
+                <h3>Sarah Thompson</h3>
+                <span>Service Advisor</span>
+
+                <p>
+                    Helping customers choose the right services
+                    and ensuring complete satisfaction.
+                </p>
+            </div>
+        </div>
+
+        <!-- Team Member 4 -->
+        <div class="team-card">
+            <img src="team4.webp" alt="Detailing Specialist">
+
+            <div class="team-content">
+                <h3>James Anderson</h3>
+                <span>Detailing Specialist</span>
+
+                <p>
+                    Expert in interior and exterior detailing,
+                    paint protection, and vehicle finishing.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="pricing-section reveal">
+
+    <div class="pricing-heading">
+        <h2>OUR SERVICE PACKAGES</h2>
+        <p>Professional automobile care solutions tailored to your vehicle's needs.</p>
+    </div>
+
+    <div class="pricing-container reveal">
+
+        <!-- Basic Service -->
+        <div class="pricing-card">
+            <h3>Basic Service</h3>
+            <div class="price">$49</div>
+
+            <ul>
+                <li>✔ Engine Oil Change</li>
+                <li>✔ Oil Filter Replacement</li>
+                <li>✔ Battery Check</li>
+                <li>✔ Tire Pressure Inspection</li>
+                <li>✔ Vehicle Safety Check</li>
+            </ul>
+
+            <a href="404.html" class="pricing-btn">Book Service</a>
+        </div>
+
+        <!-- Standard Service -->
+        <div class="pricing-card featured">
+            <span class="badge">Most Popular</span>
+
+            <h3>Standard Service</h3>
+            <div class="price">$99</div>
+
+            <ul>
+                <li>✔ Complete Engine Inspection</li>
+                <li>✔ Oil & Filter Replacement</li>
+                <li>✔ Brake System Check</li>
+                <li>✔ Wheel Alignment</li>
+                <li>✔ Interior Vacuum Cleaning</li>
+            </ul>
+
+            <a href="404.html" class="pricing-btn">Book Service</a>
+        </div>
+
+        <!-- Premium Service -->
+        <div class="pricing-card">
+            <h3>Premium Service</h3>
+            <div class="price">$199</div>
+
+            <ul>
+                <li>✔ Full Vehicle Diagnostics</li>
+                <li>✔ Engine Tuning & Performance Check</li>
+                <li>✔ Brake & Suspension Service</li>
+                <li>✔ Complete Car Detailing</li>
+                <li>✔ Priority Customer Support</li>
+            </ul>
+
+            <a href="404.html" class="pricing-btn">Book Service</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="blog-section">
+
+    <div class="blog-heading reveal">
+        <h2>Latest Automotive Insights</h2>
+        <p>Stay updated with expert tips, vehicle maintenance guides, and industry news.</p>
+    </div>
+
+    <div class="blog-container reveal">
+
+        <!-- Blog 1 -->
+        <div class="blog-card">
+            <img src="blog1.webp" alt="Car Maintenance">
+
+            <div class="blog-content">
+                <span class="blog-date">June 01, 2026</span>
+
+                <h3>5 Essential Car Maintenance Tips for Longer Vehicle Life</h3>
+
+                <p>
+                    Learn how regular servicing, oil changes, and tire inspections
+                    can improve your vehicle's performance and lifespan.
+                </p>
+
+                <a href="404.html" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <!-- Blog 2 -->
+        <div class="blog-card">
+            <img src="blog2.webp" alt="Engine Care">
+
+            <div class="blog-content">
+                <span class="blog-date">May 25, 2026</span>
+
+                <h3>Signs Your Vehicle Needs Immediate Engine Service</h3>
+
+                <p>
+                    Discover common warning signs such as unusual noises,
+                    reduced fuel efficiency, and engine warning lights.
+                </p>
+
+                <a href="404.html" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+        <!-- Blog 3 -->
+        <div class="blog-card">
+            <img src="blog3.webp" alt="Road Safety">
+
+            <div class="blog-content">
+                <span class="blog-date">May 18, 2026</span>
+
+                <h3>Road Safety Checklist Before Every Long Journey</h3>
+
+                <p>
+                    Ensure a safe and comfortable trip by checking brakes,
+                    tires, battery condition, and emergency equipment.
+                </p>
+
+                <a href="404.html" class="read-more">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer class="footer">
+
+<div class="footer-top"></div>
+
+<div class="footer-container">
+
+
+<!-- COLUMN 1 -->
+
+<div class="footer-about">
+
+<div class="footer-logo">
+
+<a href="index.html">
+<img src="Stackly-logo-Blue.webp" alt="logo"></a>
+
+</div>
+
+<p>
+
+Professional automobile repair services with certified technicians and modern equipment to keep your vehicle running perfectly.
+
+</p>
+
+
+<div class="footer-phone">
+
+<div class="phone-icon">
+
+<i class="fa-solid fa-phone"></i>
+
+</div>
+
+<h2>
+
+(406) 555-0120
+
+</h2>
+
+</div>
+
+</div>
+
+
+
+<!-- COLUMN 2 -->
+
+<div class="footer-links">
+
+<h3>
+
+QUICK LINKS
+
+</h3>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="blog.html">Blog</a>
+
+<a href="contact.html">Contact</a>
+
+</div>
+
+
+
+<!-- COLUMN 3 -->
+
+<div class="footer-links">
+
+<h3>
+
+DISCOVER MORE
+
+</h3>
+
+<a href="404.html">Brake System Repair</a>
+
+<a href="404.html">Diagnostic Services</a>
+
+<a href="404.html">Electrical System</a>
+
+<a href="404.html">Tyre Services</a>
+
+<a href="404.html">Steering Repair</a>
+
+</div>
+
+
+
+<!-- COLUMN 4 -->
+
+<div class="footer-contact">
+
+<h3>
+
+LOCATION & CONTACT
+
+</h3>
+
+
+<div>
+
+<i class="fa-solid fa-location-dot"></i>
+
+<span>
+
+901 Chennai,
+Tamil Nadu, India
+
+</span>
+
+</div>
+
+
+<div>
+
+<i class="fa-solid fa-envelope"></i>
+
+<span>
+
+info@stackly.com
+
+</span>
+
+</div>
+
+
+<div>
+
+<i class="fa-solid fa-globe"></i>
+
+<span>
+
+www.stackly.com
+
+</span>
+
+</div>
+
+
+<div>
+
+<i class="fa-solid fa-calendar"></i>
+
+<span>
+
+Sun - Thu : Open 24/7
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="footer-bottom">
+
+<p>
+
+Stackly 2026 All Rights Reserved
+
+</p>
+
+
+<div class="socials">
+
+<a href="404.html"><i class="fa-brands fa-facebook-f"></i></a>
+
+<a href="404.html"><i class="fa-brands fa-x-twitter"></i></a>
+
+<a href="404.html"><i class="fa-brands fa-instagram"></i></a>
+
+<a href="404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+.settings-wrapper {
+    padding: 20px;
+    background: transparent;
+    min-height: 100vh;
+}
+
+/* TITLE */
+.settings-title {
+    background: linear-gradient(145deg, #141414, #1c1c1c);
+    padding: 18px 22px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Orange glow effect */
+.settings-title::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -40%;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 77, 28, 0.25);
+    filter: blur(40px);
+    border-radius: 50%;
+}
+
+/* Heading */
+.settings-title h2 {
+    font-size: 22px;
+    margin: 0;
+    color: #ff4d1c;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* Subtitle */
+.settings-title p {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #cbd5e1;
+    opacity: 0.9;
+}
+
+/* Hover effect */
+.settings-title {
+    transition: all 0.3s ease;
+}
+
+.settings-title:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .settings-title {
+        padding: 15px;
+    }
+
+    .settings-title h2 {
+        font-size: 18px;
+    }
+
+    .settings-title p {
+        font-size: 13px;
+    }
+}
+/* CARD DESIGN */
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 10px;
+}
+
+/* CARD STYLE */
+.settings-card {
+    background: linear-gradient(145deg, #141414, #1c1c1c);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #ff4d1c;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.settings-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Orange glow accent */
+.settings-card::before {
+    content: "";
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 140px;
+    height: 140px;
+    background: rgba(255, 77, 28, 0.12);
+    border-radius: 50%;
+    filter: blur(30px);
+}
+
+/* CARD TITLE */
+.settings-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #fff;
+}
+
+/* LABEL */
+.settings-card label {
+    display: block;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+/* INPUT FIELDS */
+.settings-card input {
+    background: #111;
+    color: #fff;
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* INPUT FOCUS EFFECT */
+.settings-card input:focus {
+    border-color: #ff4d1c;
+    box-shadow: 0 0 0 3px rgba(255, 77, 28, 0.15);
+}
+
+/* BUTTON */
+.btn-save {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #ff4d1c, #e63e10);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.btn-save:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px rgba(255, 77, 28, 0.25);
+}
+
+/* ANIMATION */
+.settings-card {
+    animation: fadeUp 0.5s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media screen and (max-width:768px){
+
+.settings-grid{
+
+display:grid;
+
+grid-template-columns:1fr;
+
+gap:15px;
+
+}
+
+.settings-wrapper{
+
+padding-bottom:120px;
+
+}
+
+}
